@@ -49,7 +49,7 @@ def weighted_lotto():
 st.set_page_config(page_title="로또 번호 추천기", page_icon="🎯")
 
 # 제목 표시
-st.title("🎯 가중치 기반 로또 번호 추천기")
+st.title("🎯 로또 번호 자동 추천기")
 st.write("과거 출현 빈도 데이터를 바탕으로 번호를 추천해드립니다.")
 
 # 구분선
@@ -65,7 +65,7 @@ count = st.number_input("생성할 게임 수 (최대 100게임)", min_value=1, 
 
 # 버튼을 클릭하면 번호를 생성합니다.
 if st.button("번호 생성하기", type="primary"):
-    st.success(f"{count}개의 게임을 생성했습니다!")
+    st.success(f"🧧{count}개의 게임을 생성했습니다!")
     
     # 입력받은 게임 수만큼 반복하며 번호를 생성하고 출력합니다.
     for i in range(count):
